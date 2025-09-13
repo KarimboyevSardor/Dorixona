@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.Dori"
+    android:padding="16dp"
+    android:background="#F9F9F9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Dori rasmi -->
+        <ImageView
+            android:id="@+id/ivDrugImage"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_launcher_background"
+            android:scaleType="fitXY"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- Dori nomi -->
+        <TextView
+            android:id="@+id/dori_nomi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Paracetamol 500mg"
+            android:textColor="#2F4F4F"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Faol modda va ishlab chiqaruvchi -->
+        <TextView
+            android:id="@+id/ishlab_chiqaruvchi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ishlab chiqaruvchi: Pfizer"
+            android:textColor="#757575"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Chiziq ajratuvchi -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DDDDDD"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Qo'llanilishi -->
+        <TextView
+            android:id="@+id/tvIndicationsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Qo'llanilishi:"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"
+            android:gravity="start"
+            android:paddingStart="16dp" />
+
+        <TextView
+            android:id="@+id/qollanilishi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Og'riq va haroratni pasaytirish uchun ishlatiladi."
+            android:textColor="#2F4F4F"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"
+            android:paddingStart="16dp" />
+
+        <!-- Dozalash -->
+        <TextView
+            android:id="@+id/tvDosageTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dozalash:"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"
+            android:gravity="start"
+            android:paddingStart="16dp" />
+
+        <TextView
+            android:id="@+id/dozalash"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kattalar uchun: kuniga 2-3 marta, 1 tabletka.\nBolalar uchun: faqat shifokor tavsiyasi bilan."
+            android:textColor="#2F4F4F"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"
+            android:paddingStart="16dp" />
+
+        <!-- Yon ta'sirlar -->
+        <TextView
+            android:id="@+id/tvSideEffectsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Yomon ta'sirlar:"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"
+            android:gravity="start"
+            android:paddingStart="16dp" />
+
+        <TextView
+            android:id="@+id/yomon_tasiri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ko‘ngil aynishi, bosh og‘rig‘i, allergik reaktsiyalar kuzatilishi mumkin."
+            android:textColor="#2F4F4F"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp"
+            android:paddingStart="16dp" />
+
+        <!-- Miqdorni tanlash -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <!-- Minus tugmasi -->
+            <Button
+                android:id="@+id/btnMinus"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:text="-"
+                android:textSize="24sp"
+                android:textColor="#ffffff"
+                android:backgroundTint="@color/primary"
+                android:layout_marginEnd="8dp"
+                />
+            <!-- Son ko'rsatkichi -->
+            <TextView
+                android:id="@+id/soni"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="28sp"
+                android:textColor="#333333"
+                android:gravity="center"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginTop="5dp"/>
+
+            <!-- Plus tugmasi -->
+            <Button
+                android:id="@+id/btnPlus"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:text="+"
+                android:textSize="24sp"
+                android:textColor="#ffffff"
+                android:backgroundTint="@color/primary"
+                android:layout_marginStart="8dp"
+                />
+
+        </LinearLayout>
+
+        <!-- Savatchaga qo'shish -->
+        <Button
+            android:id="@+id/savatga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Savatchaga qo'shish"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/primary"
+            android:paddingVertical="12dp" />
+=
+    </LinearLayout>
+</ScrollView>

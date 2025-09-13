@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.Profile"
+    android:padding="16dp"
+    android:background="#F9F9F9"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Profil rasmi -->
+        <ImageView
+            android:id="@+id/ivProfileImage"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/person"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/circle"/>
+
+        <!-- Foydalanuvchi ismi -->
+        <TextView
+            android:id="@+id/tvFullName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dexqanbayev Shodlik"
+            android:textSize="22sp"
+            android:textColor="#333333"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Kasb -->
+        <TextView
+            android:id="@+id/tvOccupation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Android Developer"
+            android:textSize="16sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Hudud (Location) -->
+        <TextView
+            android:id="@+id/tvLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jizzax, O'zbekiston"
+            android:textSize="14sp"
+            android:textColor="#999999"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Ish tajribasi bo'limi -->
+        <TextView
+            android:id="@+id/tvExperienceTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ish Tajribasi"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical">
+
+            <!-- Ish tajribasi qo'shimcha bo'limi -->
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/android"
+                android:scaleType="fitXY"
+                android:layout_marginEnd="16dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Android Developer - XYZ kompaniya, 2020-yildan hozirgi kungacha"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+        </LinearLayout>
+
+        <!-- Ta'lim bo'limi -->
+        <TextView
+            android:id="@+id/tvEducationTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ta'lim"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical">
+
+            <!-- Ta'limni ko'rsatish -->
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/education"
+                android:scaleType="fitXY"
+                android:layout_marginEnd="16dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Mirzo Ulugʻbek nomidagi Oʻzbekiston milliy universiteti Jizzax filiali Amaliy matematika fakulteti Kompyuter ilmlari va dasturlash texnologiyalari yoʻnalishi 2021-2025"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+        </LinearLayout>
+
+        <!-- Ko'nikmalar bo'limi -->
+        <TextView
+            android:id="@+id/tvSkillsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ko'nikmalar"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Ko'nikmalar ro'yxati -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kotlin, Java, Android Studio"
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REST API, Firebase"
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Git, SQL"
+                android:textSize="14sp"
+                android:textColor="#555555"/>
+
+        </LinearLayout>
+
+        <!-- Qiziqishlar bo'limi -->
+        <TextView
+            android:id="@+id/tvInterestsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Qiziqishlar"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvInterests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dasturlash, texnologiyalar, sport, kitob o'qish"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Kontaktlar bo'limi -->
+        <TextView
+            android:id="@+id/tvContactTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bog'lanish"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="E-mail: dexqanbayevshodlik@gmail.com"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+
+</ScrollView>
