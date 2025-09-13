@@ -30,7 +30,7 @@
             android:id="@+id/tvFullName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Dexqanbayev Shodlik"
+            android:text="Karimboyev Sardor"
             android:textSize="22sp"
             android:textColor="#333333"
             android:textStyle="bold"
@@ -42,7 +42,7 @@
             android:id="@+id/tvOccupation"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Android Developer"
+            android:text="Mobile Developer"
             android:textSize="16sp"
             android:textColor="#777777"
             android:gravity="center"
@@ -53,7 +53,7 @@
             android:id="@+id/tvLocation"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Jizzax, O'zbekiston"
+            android:text="Xorazm, O'zbekiston"
             android:textSize="14sp"
             android:textColor="#999999"
             android:gravity="center"
@@ -92,7 +92,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Android Developer - XYZ kompaniya, 2020-yildan hozirgi kungacha"
+                android:text="Mobile Developer - XYZ kompaniya, 2020-yildan hozirgi kungacha"
                 android:textSize="14sp"
                 android:textColor="#555555"/>
 
@@ -160,7 +160,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Kotlin, Java, Android Studio"
+                android:text="Kotlin, Java, Android Studio, Flutter"
                 android:textSize="14sp"
                 android:textColor="#555555"
                 android:layout_marginBottom="6dp"/>
@@ -168,7 +168,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="REST API, Firebase"
+                android:text="REST API, Firebase, Github"
                 android:textSize="14sp"
                 android:textColor="#555555"
                 android:layout_marginBottom="6dp"/>
@@ -176,7 +176,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Git, SQL"
+                android:text="SQL"
                 android:textSize="14sp"
                 android:textColor="#555555"/>
 
@@ -197,7 +197,7 @@
             android:id="@+id/tvInterests"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Dasturlash, texnologiyalar, sport, kitob o'qish"
+            android:text="Dasturlash, texnologiyalar, Kompyuter o'yinlari"
             android:textSize="14sp"
             android:textColor="#555555"
             android:layout_marginBottom="16dp"/>
@@ -217,7 +217,7 @@
             android:id="@+id/tvEmail"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="E-mail: dexqanbayevshodlik@gmail.com"
+            android:text="E-mail: karimboyevsardor106@gmail.com"
             android:textSize="16sp"
             android:textColor="#555555"
             android:layout_marginBottom="16dp"/>
